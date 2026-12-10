@@ -69,7 +69,7 @@ const BIBTEX = `@article{observer_effect_2026,
   title={The Observer Effect in Transformers: Linear Probe Detection, Selective Activation Evasion, and Orthogonal Ensemble Defenses Under Introspective Oversight},
   author={Observer Effect Research Project},
   year={2026},
-  url={https://github.com/solanaminter/observer-effect-probe-evasion}
+  url={https://github.com/dylanler/observer-effect-probe-evasion}
 }`
 
 export default function App() {
@@ -145,7 +145,7 @@ export default function App() {
               <FileText className="w-3.5 h-3.5 text-cyan-400" /> Paper PDF
             </a>
             <a
-              href="https://github.com/solanaminter/observer-effect-probe-evasion"
+              href="https://github.com/dylanler/observer-effect-probe-evasion"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-700 bg-slate-900 hover:border-slate-500 text-slate-200 transition"
@@ -490,7 +490,7 @@ export default function App() {
                 <FileText className="w-4 h-4" /> Open Compiled Paper (PDF)
               </a>
               <a
-                href="https://github.com/solanaminter/observer-effect-probe-evasion"
+                href="https://github.com/dylanler/observer-effect-probe-evasion"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-800 border border-slate-700 text-slate-200 text-xs font-semibold hover:bg-slate-700 transition"
